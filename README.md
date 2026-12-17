@@ -1,7 +1,7 @@
 # Geocodificação de endereços brasileiros.
 
 <p align="center">
-  <sub>Autores: Dayan Carvalho Ramos Salles de Oliveira, Alexandre Vilhena da Silva Neto, Mário Cesar Ferreira Lima Junior, Julia Stefanie Santos Mendonça, Fabiana Godoy Malaspina, Camila Arantes Ferreira Brecht D'oliveira </sub>
+  <sub>Autores: Alexandre Vilhena da Silva Neto, Dayan Carvalho Ramos Salles de Oliveira, Mário Cesar Ferreira Lima Junior, Julia Stefanie Santos Mendonça, Fabiana Godoy Malaspina, Camila Arantes Ferreira Brecht D'oliveira </sub>
 </p>
 
 Recebe um CSV com endereços e devolve o mesmo CSV acrescido de latitude, longitude, a etapa que resolveu cada registro e um nível de precisão. Durante o processamento não há nenhuma chamada de rede — só na preparação das bases de referência, que acontece uma vez.
