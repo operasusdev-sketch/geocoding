@@ -351,4 +351,4 @@ Dados de referência, com suas próprias licenças:
 - **Malha de municípios**, IBGE, API de Localidades, dados abertos
 - **OpenStreetMap**, © colaboradores do OpenStreetMap, sob [ODbL](https://www.openstreetmap.org/copyright) — o uso dos dados derivados exige atribuição
 
-Licença do código: a definir pelos autores.
+
