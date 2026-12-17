@@ -341,12 +341,6 @@ res = executar_pipeline(df, campos, usar_osm=True)
 
 ---
 
-## Créditos e licença
-
-Desenvolvido no Núcleo de Governança de Dados (NGD), DAENT/SVSA, Ministério da Saúde.
-
-Autores: Alexandre Neto, Dayan Oliveira e Mario Cesar.
-
 Dados de referência, com suas próprias licenças:
 
 - **CNEFE — Censo 2022**, IBGE, dados abertos, empacotado por [ipeaGIT/padronizacao_cnefe](https://github.com/ipeaGIT/padronizacao_cnefe)
